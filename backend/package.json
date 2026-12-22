@@ -5,18 +5,12 @@
   "main": "src/server.js",
   "scripts": {
     "dev": "node --watch src/server.js",
-    "start": "node src/server.js",
+    "start": "node src/embedded-start.js",
     "test": "jest --runInBand",
     "seed:admin": "node src/scripts/seedAdmin.js",
     "seed:service-requests": "node src/scripts/seedServiceRequests.js"
   },
-  "keywords": [
-    "express",
-    "mongodb",
-    "mongoose",
-    "jwt",
-    "auth"
-  ],
+  "keywords": ["express", "mongodb", "mongoose", "jwt", "auth"],
   "author": "",
   "license": "MIT",
   "dependencies": {
