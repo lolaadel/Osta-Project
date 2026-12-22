@@ -9,7 +9,7 @@ dotenv.config();
 const startServer = async () => {
   try {
     await connectDatabase();
-    const port = Number(5009);
+    const port = Number(process.env.PORT) || 5009;
     const server = http.createServer(app);
     attachChatSocket(server, app);
     server.listen(port, () => {
